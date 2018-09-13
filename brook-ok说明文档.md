@@ -65,11 +65,27 @@ brook-ok使用一键开启多个端口节点的模式开启brook和shadowsocks�
 - 若开启brook、shadowsocks服务后，主界面显示 "服务未运行",则可能是你设置的某些端口与该服务器原有端口冲突了，导致开启失败。更换一个端口重启brook-ok即可
 - 出现错误 **UnicodeDecodeError: 'ascii' codec can't decode...**
     这种情况可能是该服务器系统语言环境没有下载或配置支持utf-8的字符集
-    请尝试执行
-    ``` bash
-    export LC_CTYPE="UTF-8"
-    ```
-    而后使用locale命令查看语言环境
+    
+    使用locale命令查看语言环境
     ``` bash
     locale
     ```
+
+    1、生成zh_CN.UTF-8字符集：
+    ``` bash
+    locale-gen zh_CN.UTF-8
+    ```
+    ![](https://github.com/Ccapton/FileRepertory/blob/master/files/cn_utf8.jpeg)
+
+    若发现没有像上图一样生成zh_CN.UTF-8，而是像下图生成了en_US.UTF-8、ru_RU.UTF-8
+
+    ![](https://github.com/Ccapton/FileRepertory/blob/master/files/en_utf8.jpeg)
+
+    则用en_US.UTF-8或ru_RU.UTF-8替换 zh_CN.UTF-8 执行下面的命令
+
+    2、执行：
+    ``` bash
+    export LC_ALL=zh_CN.UTF-8
+    ```
+   
+    
