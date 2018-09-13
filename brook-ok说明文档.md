@@ -67,7 +67,7 @@ brook-ok使用一键开启多个端口节点的模式开启brook和shadowsocks�
     这种情况可能是该服务器系统语言环境没有下载或配置支持utf-8的字符集
     请尝试执行
     ``` bash
-    export LC_ALL=en_US.UTF-8
+    export LC_CTYPE=UTF-8
     ```
     而后使用locale命令查看语言环境
     ``` bash
