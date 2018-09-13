@@ -69,3 +69,7 @@ brook-ok使用一键开启多个端口节点的模式开启brook和shadowsocks�
     ``` bash
     export LC_ALL=en_US.UTF-8
     ```
+    而后使用locale命令查看语言环境
+    ``` bash
+    locale
+    ```
